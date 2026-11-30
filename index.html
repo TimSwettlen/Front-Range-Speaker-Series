@@ -23,6 +23,11 @@
     .spring-speaker .spring-detail { margin-top:.65rem; }
     .spring-speaker .spring-detail a { color:#f4c542; font-weight:700; text-decoration:none; }
     .spring-speaker .spring-detail a:hover { text-decoration:underline; }
+    /* The Dec. 3 event: show both time blocks at a glance. */
+    .dec-event-schedule { margin:.35rem 0 1.15rem; padding:.7rem .85rem; background:rgba(244,197,66,.07); border-left:3px solid #f4c542; }
+    .dec-event-schedule div + div { margin-top:.6rem; }
+    .dec-event-schedule strong { display:block; color:#ffe18a; font-size:.96rem; line-height:1.35; }
+    .dec-event-schedule span { display:block; color:#e8e9e7; font-size:.92rem; line-height:1.4; }
   </style>
 </head>
 <body>
@@ -60,7 +65,7 @@
     </section>
 
     <section class="quick-facts" aria-label="Series details">
-      <div><span class="fact-icon">◷</span><strong>Thursdays</strong><small>Networking 6:45 · Talk 7:00–8:30 PM</small></div>
+      <div><span class="fact-icon">◷</span><strong>Thursdays</strong><small>Food + networking 6:45–7:00 · Talks 7:00–8:30 PM</small></div>
       <div><span class="fact-icon">⌖</span><strong>ECCR 200</strong><small>CU Boulder</small></div>
       <div><span class="fact-icon">◎</span><strong>Food + Q&amp;A</strong><small>In-person technical talks</small></div>
       <div><span class="fact-icon">★</span><strong>Attend 5+</strong><small>$200 Amazon Gift Card drawing</small></div>
@@ -144,6 +149,10 @@
           <h3>December Event</h3>
           <p class="speaker-name">Details To Be Announced <span>CU Boulder</span></p>
           <p>Speaker and topic details are still being finalized, but registration for the Dec. 3 event is now open.</p>
+          <div class="dec-event-schedule" aria-label="December 3 event schedule">
+            <div><strong>6:45–7:00 PM</strong><span>Networking + food</span></div>
+            <div><strong>7:00–8:30 PM</strong><span>Presentation</span></div>
+          </div>
           <a class="button button-card js-event-register" data-event="student" href="https://events.vtools.ieee.org/m/595474">Register for Dec. 3 ↗</a>
         </article>
       </div>
@@ -202,7 +211,7 @@
       <div>
         <p class="eyebrow">Location</p>
         <h2>ECCR 200 · CU Boulder</h2>
-        <p>Join us in person on Thursdays. Networking and on-site registration run from <strong>6:45–7:00 PM</strong>; the speaker begins at <strong>7:00 PM</strong>.</p>
+        <p>Join us in person on Thursdays. <strong>Networking + food: 6:45–7:00 PM.</strong> <strong>Presentations: 7:00–8:30 PM.</strong> On-site check-in is available before the talk.</p>
         <a class="button button-secondary js-map-link" href="#" target="_blank" rel="noopener">View Map</a>
       </div>
       <div class="location-note">
