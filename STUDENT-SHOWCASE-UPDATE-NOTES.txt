@@ -1,0 +1,27 @@
+DECEMBER 3 STUDENT PROJECT SHOWCASE — SITE UPDATE (v1.29)
+
+Unzip and upload the contents into the root of the existing GitHub Pages repository,
+keeping the subfolders shown in the ZIP. This is a static website update; no build is required.
+
+Changed root files:
+ - index.html (replaces December TBD / registration with past-event recap)
+ - site-config.js (disables past December registration link)
+New root file:
+ - student-showcase-2026-12-03.html
+New assets:
+ - assets/student-showcase-2026-12-03-a.webp through -e.webp (5 photos)
+ - assets/student-showcase-{anthony,steven,pranav,sean,ally,ryan}-cover.webp
+ - assets/presentations/student-showcase-2026-12-03/ (6 original PDF decks)
+
+IMPORTANT: Before uploading to a public GitHub repository, get permission from each presenter
+and review all PDFs and photographs for sensitive content and third-party permissions.
+Some decks include presenter email addresses and one includes a phone number. No PDFs
+were edited or redacted. If you want those removed, request revised PDFs before upload.
+
+After pushing, verify:
+ - homepage December card links to student-showcase-2026-12-03.html
+ - six PDF buttons work
+ - five photos and six preview thumbnails load
+ - no December registration button remains
+
+The zip is ready for manual uploading; it does NOT publish anything to GitHub.
